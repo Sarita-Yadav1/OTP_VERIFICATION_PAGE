@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sarita OPT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        
+        <H3>OPT VERIFICATION</H3>
+           <div class="inp">
+            <input type="text" maxlength="1">
+            <input type="text" maxlength="1">
+            <input type="text" maxlength="1">
+            <input type="text" maxlength="1">
+           </div>
+        <p> Don't get the code</p>
+        <a href=""Resend</a></a>
+        <button>Varify</button>
+
+
+    </div>
+</body>
+<Script>
+    let input = [...document.querySelectorAll('input')];
+    console.log(input)
+    input.forEach(element  =>{
+        element.addEventListener('keyup',( =>{
+            if(input.indexof(element)+1 != input.length)
+              input[input.indexof(element)+1].focus()
+        }))
+    })
+</Script>
+</html>
